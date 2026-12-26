@@ -1,6 +1,9 @@
 {
   "name": "angular-paginator",
   "version": "14.0.0",
+  "exports": {
+    ".": "./src/public-api.ts"
+  },
   "description": "Pagination for Angular Applications",
   "license": "MIT",
   "repository": "https://github.com/sibiraj-s/angular-paginator.git",
@@ -15,8 +18,5 @@
   "peerDependencies": {
     "@angular/common": ">=20.0.0",
     "@angular/core": ">=20.0.0"
-  },
-  "dependencies": {
-    "tslib": "^2.3.0"
   }
 }

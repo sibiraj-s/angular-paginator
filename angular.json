@@ -6,17 +6,21 @@
     "angular-paginator": {
       "projectType": "library",
       "root": "projects/angular-paginator",
-      "sourceRoot": "projects/angular-paginator/src",
+      "sourceRoot": "projects/angular-paginator",
       "prefix": "",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
+          "options": {
+            "tsConfig": "projects/angular-paginator/tsconfig.lib.json",
+            "outputPath": "dist/angular-paginator"
+          },
           "configurations": {
             "production": {
               "tsConfig": "projects/angular-paginator/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/angular-paginator/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
           "defaultConfiguration": "production"
